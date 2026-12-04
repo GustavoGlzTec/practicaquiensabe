@@ -1,0 +1,5 @@
+.env
+client_secrets.json
+authorized_user.json
+__pycache__/
+token.env
